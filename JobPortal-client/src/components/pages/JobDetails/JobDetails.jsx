@@ -114,7 +114,6 @@ const JobDetails = () => {
                 method: "POST",
                 body: JSON.stringify({
                     jobId: id,
-                    job_title: jobQuery.data.job_title,
                     resumeLink,
                 }),
             });
@@ -126,6 +125,8 @@ const JobDetails = () => {
             toast.success("Applied successfully");
             reset();
             queryClient.invalidateQueries({ queryKey: ["job", id] });
+            queryClient.invalidateQueries({ queryKey: ["jobs"] });
+            queryClient.invalidateQueries({ queryKey: ["applications", user?.uid] });
             setTimeout(() => navigate("/allJobs"), 1200);
         },
         onError: (error) => {
@@ -154,7 +155,7 @@ const JobDetails = () => {
             return;
         }
         if (!resumeLink) {
-            setErrorMessage("Please provide a resume link");
+            setErrorMessage("Please provide a resume or portfolio link");
             return;
         }
         setErrorMessage("");
@@ -251,11 +252,11 @@ const JobDetails = () => {
                             </label>
                             <label className="form-control w-full">
                                 <div className="label" >
-                                    <span className="label-text">Your Resume Link</span>
+                                    <span className="label-text">Your Resume/Portfolio Link</span>
                                 </div>
                                 <input
                                     type="url"
-                                    placeholder="Enter your Resume Link"
+                                    placeholder="Enter your resume or portfolio link"
                                     className="input input-bordered w-full"
                                     {...register("resumeLink", { required: true })}
                                 />

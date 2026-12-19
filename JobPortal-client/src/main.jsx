@@ -15,6 +15,7 @@ import Home from './components/pages/Home/Home.jsx';
 import AddJob from './components/pages/AddJob/AddJob.jsx';
 import PrivateRoute from './components/PrivateRoute/PrivateRoute.jsx';
 import JobDetails from './components/pages/JobDetails/JobDetails.jsx';
+import JobApplicants from './components/pages/JobApplicants/JobApplicants.jsx';
 import AllJobs from './components/pages/AllJobs/AllJobs.jsx';
 import MyJobs from './components/pages/MyJobs/MyJobs.jsx';
 import UpdateJob from './components/pages/UpdateJob/UpdateJob.jsx';
@@ -65,6 +66,10 @@ const router = createBrowserRouter([
       {
         path: "/job/:id",
         element: <PrivateRoute><JobDetails></JobDetails></PrivateRoute>
+      },
+      {
+        path: "/job/:id/applicants",
+        element: <PrivateRoute><JobApplicants></JobApplicants></PrivateRoute>
       },
       {
         path: "/userProfile",

@@ -70,7 +70,7 @@ const AppliedJobs = () => {
         addText(`Salary: ${application.job?.salary_range || application.salary_range}`);
         addText(`Employer: ${application.job?.userName || application.job?.ownerEmail || application.job?.userEmail}`);
         addText(`Applied on: ${application.appliedAt ? new Date(application.appliedAt).toLocaleString() : "Not available"}`);
-        addText(`Resume: ${application.resumeLink}`);
+        addText(`Resume/portfolio: ${application.resumeLink}`);
         y += 4;
       });
 
@@ -158,7 +158,7 @@ const AppliedJobs = () => {
                         href={application.resumeLink}
                         target="_blank"
                         rel="noreferrer"
-                      >View Resume</a>
+                      >View Resume/Portfolio</a>
                     </div>
                   </div>
                 </article>

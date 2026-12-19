@@ -1,0 +1,50 @@
+[
+  {
+    "job_banner": "https://images.unsplash.com/photo-1497366754035-f200968a6e72",
+    "job_title": "Frontend Developer",
+    "job_category": "Remote",
+    "salary_range": "$75,000 - $95,000",
+    "job_description": "Build accessible, responsive web experiences for customers and work closely with product designers and backend engineers.",
+    "job_responsibilities": "Develop React interfaces; write maintainable tests; review pull requests; improve page performance and accessibility.",
+    "why_work_with_us": "Flexible remote work, a supportive engineering team, and an annual learning budget.",
+    "posting_date": "2026-11-26",
+    "application_deadline": "2026-12-31",
+    "applicants_number": 0
+  },
+  {
+    "job_banner": "https://images.unsplash.com/photo-1497366216548-37526070297c",
+    "job_title": "Backend Engineer",
+    "job_category": "Hybrid",
+    "salary_range": "$90,000 - $120,000",
+    "job_description": "Design reliable APIs and data services for a growing platform, collaborating with engineers across the product organization.",
+    "job_responsibilities": "Build Node.js services; design database schemas; monitor production systems; document APIs and operational practices.",
+    "why_work_with_us": "Meaningful product work, flexible hybrid schedules, and opportunities to grow your technical skills.",
+    "posting_date": "2026-11-26",
+    "application_deadline": "2027-01-15",
+    "applicants_number": 0
+  },
+  {
+    "job_banner": "https://images.unsplash.com/photo-1521737711867-e3b97375f902",
+    "job_title": "Product Designer",
+    "job_category": "On Site",
+    "salary_range": "$70,000 - $88,000",
+    "job_description": "Turn customer research and product goals into clear user flows, prototypes, and polished experiences across web applications.",
+    "job_responsibilities": "Conduct user research; create wireframes and prototypes; collaborate with product and engineering; maintain design systems.",
+    "why_work_with_us": "A collaborative design culture, direct customer impact, and a well-equipped downtown office.",
+    "posting_date": "2026-11-26",
+    "application_deadline": "2027-01-10",
+    "applicants_number": 0
+  },
+  {
+    "job_banner": "https://images.unsplash.com/photo-1521737711867-e3b97375f902",
+    "job_title": "Technical Content Writer",
+    "job_category": "Part-Time",
+    "salary_range": "$30 - $45 per hour",
+    "job_description": "Create accurate, approachable technical guides that help developers understand and use modern web platform tools.",
+    "job_responsibilities": "Research technical topics; write tutorials; edit documentation; collaborate with engineers and content reviewers.",
+    "why_work_with_us": "Flexible part-time hours, a fully remote team, and the chance to make technical concepts easier to learn.",
+    "posting_date": "2026-11-26",
+    "application_deadline": "2027-01-05",
+    "applicants_number": 0
+  }
+]

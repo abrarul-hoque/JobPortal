@@ -31,7 +31,7 @@ const HowItWorks = () => {
                         <FaUserPlus />
                     </div>
                     <h1 className='text-2xl font-bold'>Apply for a Job</h1>
-                    <p>Choose an opportunity and submit your application with your resume link.</p>
+                    <p>Choose an opportunity and submit your application with a resume or portfolio link.</p>
                 </div>
                 <div className="shadow-lg rounded p-6 how-it-work-card">
                     <div className='flex justify-center searchIcon mx-auto bg-[#2847FF] p-6 w-16 rounded-xl'>

@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { Helmet } from "react-helmet";
 import Swal from "sweetalert2";
-import { MdOutlinePageview } from "react-icons/md";
+import { MdOutlinePageview, MdPeopleAlt } from "react-icons/md";
 import { FaPenNib } from "react-icons/fa";
 import { RiDeleteBin2Fill } from "react-icons/ri";
 import { AuthContext } from "../../AuthProvider/AuthProvider";
@@ -110,7 +110,7 @@ const MyJobs = () => {
         </div>
       )}
 
-      {jobs.length > 0 && (
+      {jobs?.length > 0 && (
         <div className="overflow-x-auto mt-6 mb-10">
           <table className="table">
             <thead>
@@ -124,7 +124,7 @@ const MyJobs = () => {
               </tr>
             </thead>
             <tbody>
-              {jobs.map((job) => (
+              {jobs?.map((job) => (
                 <tr key={job._id}>
                   <td>{job.job_title}</td>
                   {/* <td>{job.posting_date}</td>
@@ -134,6 +134,11 @@ const MyJobs = () => {
                   <td>{job.salary_range}</td>
                   <td>{job.applicants_number || 0}</td>
                   <td className="flex gap-2">
+                    <Link
+                      to={`/job/${job._id}/applicants`}
+                      className="btn btn-success btn-sm"
+                      title="View Applicants"
+                    ><MdPeopleAlt /><span>View Applicants</span></Link>
                     <Link to={`/job/${job._id}`} className="btn btn-warning btn-sm" title="View"><MdOutlinePageview /></Link>
                     <Link to={`/updateJob/${job._id}`} className="btn btn-info btn-sm" title="Update"><FaPenNib /></Link>
                     <button
