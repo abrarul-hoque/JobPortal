@@ -1,5 +1,10 @@
 # JobPortal Database Design
 
+> **Target schema, not the current database schema:** This document contains
+> proposed canonical `users`/`applications` collections and fields not
+> implemented by the current application. The as-built collections and fields
+> are documented in [PROJECT_DESIGN.md](./PROJECT_DESIGN.md).
+
 ## 1. Database
 
 Database name: `jobPortalDB`

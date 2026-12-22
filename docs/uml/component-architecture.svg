@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="700" viewBox="0 0 1280 700">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#355b78"/></marker>
+    <style>
+      .title{font:700 28px Arial;fill:#17324d}.head{font:700 20px Arial;fill:#17324d}.txt{font:16px Arial;fill:#263f54}
+      .box{fill:#f5f9fc;stroke:#2c6e9b;stroke-width:3}.external{fill:#fff7e6;stroke:#b27720;stroke-width:3}
+      .db{fill:#edf8f2;stroke:#327553;stroke-width:3}.edge{stroke:#355b78;stroke-width:3;fill:none;marker-end:url(#arrow)}
+      .label{font:14px Arial;fill:#355b78}
+    </style>
+  </defs>
+  <rect width="1280" height="700" fill="#fff"/>
+  <text x="640" y="48" text-anchor="middle" class="title">JobPortal - Component / Deployment View</text>
+  <rect x="55" y="175" width="300" height="300" rx="16" class="box"/>
+  <text x="205" y="215" text-anchor="middle" class="head">Browser Client</text>
+  <text x="85" y="265" class="txt">React 18 + Vite</text>
+  <text x="85" y="300" class="txt">React Router / Query</text>
+  <text x="85" y="335" class="txt">Firebase client SDK</text>
+  <text x="85" y="370" class="txt">Job/application UI</text>
+  <text x="85" y="405" class="txt">jsPDF summary export</text>
+
+  <rect x="470" y="80" width="300" height="170" rx="16" class="external"/>
+  <text x="620" y="122" text-anchor="middle" class="head">Firebase</text>
+  <text x="500" y="166" class="txt">Authentication</text>
+  <text x="500" y="199" class="txt">ID tokens + user profile</text>
+
+  <rect x="470" y="340" width="300" height="220" rx="16" class="box"/>
+  <text x="620" y="382" text-anchor="middle" class="head">Express API</text>
+  <text x="500" y="426" class="txt">REST routes + validation</text>
+  <text x="500" y="461" class="txt">Firebase Admin verifier</text>
+  <text x="500" y="496" class="txt">Job/application services</text>
+  <text x="500" y="531" class="txt">CORS + health endpoint</text>
+
+  <rect x="900" y="340" width="320" height="220" rx="16" class="db"/>
+  <text x="1060" y="382" text-anchor="middle" class="head">MongoDB</text>
+  <text x="930" y="426" class="txt">Database: jobPortalDB</text>
+  <text x="930" y="461" class="txt">jobs collection</text>
+  <text x="930" y="496" class="txt">appliedJobs collection</text>
+  <text x="930" y="531" class="txt">Partial unique indexes</text>
+
+  <path d="M355 260 C400 210 430 185 470 175" class="edge"/>
+  <text x="385" y="190" class="label">sign in / ID token</text>
+  <path d="M470 215 C425 240 400 270 355 305" class="edge"/>
+  <text x="382" y="280" class="label">auth state</text>
+  <path d="M355 410 L470 440" class="edge"/>
+  <text x="368" y="400" class="label">HTTPS + Bearer token</text>
+  <path d="M770 445 L900 445" class="edge"/>
+  <text x="785" y="430" class="label">MongoDB driver</text>
+  <path d="M770 380 C815 280 840 205 770 175" class="edge"/>
+  <text x="800" y="275" class="label">verify Firebase ID token</text>
+  <text x="640" y="635" text-anchor="middle" class="txt">Application PDFs are generated in the browser; private credentials remain on the server.</text>
+</svg>

@@ -1,5 +1,10 @@
 # JobPortal Requirement Traceability
 
+> **Archived matrix:** This provisional pre-implementation matrix uses
+> non-authoritative IDs and stale implementation statuses. The current matrix
+> is [REQUIREMENT_TRACEABILITY_CURRENT.md](./REQUIREMENT_TRACEABILITY_CURRENT.md),
+> based on the requirement IDs in `resources/SRC_JobPortal.docx`.
+
 > **Historical baseline:** This was the provisional pre-implementation matrix. Its initial statuses are superseded by the implementation QA in [QA_TEST_REPORT.md](./QA_TEST_REPORT.md) and [SRS_COMPLIANCE_REPORT.md](./SRS_COMPLIANCE_REPORT.md). IDs below were provisional and were not extracted from the official PDFs.
 
 ## Status Definitions

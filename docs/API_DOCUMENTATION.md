@@ -1,5 +1,10 @@
 # JobPortal API Documentation
 
+> **Target API design, not an implemented contract:** This document includes
+> proposed routes and payloads that do not all exist in the current server.
+> For the live route list, use [API_REFERENCE.md](./API_REFERENCE.md). Do not
+> describe the unimplemented endpoints below as shipped features.
+
 ## 1. Base URLs
 
 The frontend must obtain the backend URL from `VITE_API_URL`.

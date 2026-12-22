@@ -1,5 +1,11 @@
 # JobPortal Implementation Roadmap
 
+> **Original implementation plan:** This phased plan predates the current
+> code and includes tasks already completed. For remaining verified work, see
+> [NEXT_STEPS.md](./NEXT_STEPS.md); for current architecture and evidence see
+> [PROJECT_DESIGN.md](./PROJECT_DESIGN.md) and
+> [QA_TEST_REPORT_CURRENT.md](./QA_TEST_REPORT_CURRENT.md).
+
 ## 0. Rules
 
 - Do not remove working routes until replacements are tested.

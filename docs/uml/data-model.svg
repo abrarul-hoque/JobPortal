@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <defs>
+    <style>
+      .title{font:700 28px Arial;fill:#17324d}.head{font:700 20px Arial;fill:#17324d}
+      .txt{font:15px Arial;fill:#263f54}.box{fill:#f5f9fc;stroke:#2c6e9b;stroke-width:3}
+      .external{fill:#fff7e6;stroke:#b27720;stroke-width:3}.line{stroke:#355b78;stroke-width:3;fill:none}
+      .label{font:15px Arial;fill:#355b78}
+    </style>
+  </defs>
+  <rect width="1200" height="700" fill="#fff"/>
+  <text x="600" y="48" text-anchor="middle" class="title">JobPortal - Data Model (Implemented)</text>
+  <rect x="55" y="170" width="260" height="300" rx="14" class="external"/>
+  <text x="185" y="210" text-anchor="middle" class="head">Firebase Auth</text>
+  <text x="85" y="258" class="txt">uid</text><text x="85" y="290" class="txt">email</text>
+  <text x="85" y="322" class="txt">displayName</text><text x="85" y="354" class="txt">photoURL</text>
+  <text x="85" y="410" class="txt">No MongoDB users collection</text>
+
+  <rect x="455" y="120" width="310" height="410" rx="14" class="box"/>
+  <text x="610" y="160" text-anchor="middle" class="head">jobs</text>
+  <text x="485" y="205" class="txt">_id: ObjectId</text>
+  <text x="485" y="235" class="txt">ownerUid / ownerEmail / ownerName</text>
+  <text x="485" y="265" class="txt">job_title / job_category</text>
+  <text x="485" y="295" class="txt">job_description / responsibilities</text>
+  <text x="485" y="325" class="txt">posting_date / application_deadline</text>
+  <text x="485" y="355" class="txt">salary_range / applicants_number</text>
+  <text x="485" y="410" class="txt">Owner identity from token</text>
+  <text x="485" y="440" class="txt">Partial legacy owner fields retained</text>
+  <text x="485" y="485" class="txt">Unique job _id</text>
+
+  <rect x="855" y="120" width="300" height="410" rx="14" class="box"/>
+  <text x="1005" y="160" text-anchor="middle" class="head">appliedJobs</text>
+  <text x="885" y="205" class="txt">_id: ObjectId</text>
+  <text x="885" y="235" class="txt">jobId: string</text>
+  <text x="885" y="265" class="txt">seekerUid / appliedUser</text>
+  <text x="885" y="295" class="txt">applicantName / applicantEmail</text>
+  <text x="885" y="325" class="txt">resumeLink / appliedAt</text>
+  <text x="885" y="380" class="txt">Unique partial indexes:</text>
+  <text x="885" y="410" class="txt">(jobId, seekerUid)</text>
+  <text x="885" y="440" class="txt">(jobId, appliedUser)</text>
+  <text x="885" y="485" class="txt">One applicant per job</text>
+
+  <path d="M315 400 L455 400" class="line"/>
+  <text x="385" y="385" text-anchor="middle" class="label">verified owner</text>
+  <path d="M765 550 L855 550" class="line"/>
+  <text x="810" y="575" text-anchor="middle" class="label">jobId references jobs._id</text>
+  <text x="600" y="615" text-anchor="middle" class="txt">Job/application writes use a MongoDB transaction for application insert and applicant-count increment.</text>
+  <text x="600" y="650" text-anchor="middle" class="txt">Firebase account identifiers are retained on jobs/applications; profiles are not duplicated in MongoDB.</text>
+</svg>

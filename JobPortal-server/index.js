@@ -35,8 +35,8 @@ app.use(cors(
             'http://localhost:5173',
             'http://localhost:5174',
             'http://localhost:5000',
-            'https://job-portal-abrar.netlify.app'
-
+            'https://job-portal-abrar.netlify.app',
+            'https://jobportal-an.netlify.app'
         ],
         credentials: true
     }
@@ -160,26 +160,6 @@ async function run() {
             res.send(result);
         })
 
-        //Post a job
-        // app.post('/jobs', logger, verifyFirebaseToken, async (req, res) => {
-        //     const newJob = req.body;
-        //     const validationError = validateJobPayload(newJob);
-        //     if (validationError) {
-        //         return res.status(400).send({ message: validationError });
-        //     }
-        //     delete newJob.userEmail;
-        //     delete newJob.userName;
-        //     delete newJob.ownerUid;
-        //     delete newJob.ownerEmail;
-        //     delete newJob.applicants_number;
-        //     newJob.ownerUid = req.user.uid;
-        //     newJob.ownerEmail = req.user.email;
-        //     newJob.ownerName = req.user.name || req.user.email;
-        //     newJob.applicants_number = 0;
-
-        //     const result = await jobsCollection.insertOne(newJob);
-        //     res.status(201).send(result);
-        // })
 
         app.post('/jobs', logger, verifyFirebaseToken, async (req, res) => {
             const newJob = { ...req.body };
@@ -242,54 +222,6 @@ async function run() {
         })
 
 
-        //Update job
-        // app.put('/job/:id', verifyFirebaseToken, async (req, res) => {
-        //     const id = req.params.id;
-        //     if (!ObjectId.isValid(id)) {
-        //         return res.status(400).send({ message: "Invalid job id" });
-        //     }
-        //     const filter = {
-        //         _id: new ObjectId(id),
-        //         $or: [
-        //             { ownerUid: req.user.uid },
-        //             { userEmail: req.user.email },
-        //         ],
-        //     };
-        //     const existingJob = await jobsCollection.findOne(filter);
-        //     if (!existingJob) {
-        //         return res.status(403).send({ message: "Job not found or ownership forbidden" });
-        //     }
-
-        //     const updatedJob = req.body;
-        //     const validationError = validateJobPayload(updatedJob);
-        //     if (validationError) {
-        //         return res.status(400).send({ message: validationError });
-        //     }
-        //     delete updatedJob.ownerUid;
-        //     delete updatedJob.ownerEmail;
-        //     delete updatedJob.userEmail;
-        //     delete updatedJob.userName;
-        //     delete updatedJob.applicants_number;
-
-        //     const job = {
-        //         $set: {
-        //             job_banner: updatedJob.job_banner,
-        //             job_title: updatedJob.job_title,
-        //             job_category: updatedJob.job_category,
-        //             job_description: updatedJob.job_description,
-        //             job_responsibilities: updatedJob.job_responsibilities,
-        //             why_work_with_us: updatedJob.why_work_with_us,
-        //             application_deadline: updatedJob.application_deadline,
-        //             posting_date: updatedJob.posting_date,
-        //             salary_range: updatedJob.salary_range
-        //         }
-        //     }
-        //     const result = await jobsCollection.updateOne(
-        //         { _id: new ObjectId(id) },
-        //         job
-        //     );
-        //     res.send(result);
-        // })
 
         app.put('/job/:id', verifyFirebaseToken, async (req, res) => {
             const id = req.params.id;
@@ -524,13 +456,7 @@ async function run() {
         })
 
 
-        //APPLY A JOB // WITHOUT updating applicant_number field
-        // app.post('/applyJob', async (req, res) => {
-        //     const applyJob = req.body;
-        //     console.log("Showing Received data from /applyJob Route:", applyJob);
-        //     const result = await appliedJobsCollection.insertOne(applyJob);
-        //     res.send(result);
-        // })
+
 
         await indexesReady;
     } finally {

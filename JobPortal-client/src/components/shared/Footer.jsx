@@ -5,7 +5,7 @@ const Footer = () => {
         <div className='bg-base-200'>
             <footer className="footer p-10  text-base-content max-w-6xl mx-auto">
                 <aside>
-                    <h1 className='text-3xl font-extrabold'>Career<span className="text-[#2847FF]">Connect</span></h1>
+                    <h1 className='text-3xl font-extrabold'>Job<span className="text-[#2847FF]">Portal</span></h1>
                     <p className='w-full md:max-w-1/4 lg:max-w-96'>Welcome to our <b>Job Portal</b> – your ultimate destination for career opportunities! Discover a diverse range of job listings, from entry-level positions to executive roles, tailored to match your skills and aspirations. Explore, apply, and embark on your next professional journey with us!</p>
                 </aside>
                 <nav>

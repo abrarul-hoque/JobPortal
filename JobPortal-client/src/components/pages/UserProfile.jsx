@@ -5,7 +5,7 @@ import { updateProfile } from 'firebase/auth';
 import { AuthContext } from '../AuthProvider/AuthProvider';
 
 const UserProfile = () => {
-    const { user, setUser } = useContext(AuthContext);
+    const { user } = useContext(AuthContext);
     // console.log(user)
     const [name, setName] = useState("");
     const [photoUrl, setPhotoUrl] = useState("")
@@ -52,7 +52,6 @@ const UserProfile = () => {
             displayName: name, photoURL: photoUrl
         })
             .then(() => {
-                setUser({ ...user, displayName: name, photoURL: photoUrl })
                 successToast();
                 // e.form.reset();
                 setName("");

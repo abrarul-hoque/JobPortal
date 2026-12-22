@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <defs>
+    <style>
+      .title{font:700 28px Arial;fill:#17324d}.label{font:18px Arial;fill:#17324d}.small{font:15px Arial;fill:#17324d}
+      .boundary{fill:#f4f8fc;stroke:#52718d;stroke-width:3}.use{fill:#fff;stroke:#2c6e9b;stroke-width:2}
+      .actor{fill:#e2eef7;stroke:#234c68;stroke-width:2}.line{stroke:#57758c;stroke-width:2;fill:none}
+    </style>
+  </defs>
+  <rect width="1200" height="760" fill="#ffffff"/>
+  <text x="600" y="46" text-anchor="middle" class="title">JobPortal - Use Cases</text>
+  <rect x="280" y="82" width="880" height="630" rx="14" class="boundary"/>
+  <text x="720" y="112" text-anchor="middle" class="label">JobPortal System</text>
+  <g class="line">
+    <path d="M215 300 L285 300"/><path d="M285 190 L285 590"/>
+    <path d="M285 190 L340 190"/><path d="M285 290 L340 290"/><path d="M285 390 L340 390"/>
+    <path d="M285 490 L340 490"/><path d="M285 590 L340 590"/>
+    <path d="M255 530 L680 530"/><path d="M680 190 L680 590"/>
+    <path d="M680 190 L720 190"/><path d="M680 290 L720 290"/><path d="M680 390 L720 390"/>
+    <path d="M680 490 L720 490"/><path d="M680 590 L720 590"/>
+  </g>
+  <g>
+    <rect x="65" y="254" width="150" height="90" rx="16" class="actor"/>
+    <text x="140" y="292" text-anchor="middle" class="label">Guest</text>
+    <text x="140" y="318" text-anchor="middle" class="small">not signed in</text>
+    <rect x="65" y="484" width="190" height="92" rx="16" class="actor"/>
+    <text x="160" y="522" text-anchor="middle" class="label">Authenticated</text>
+    <text x="160" y="548" text-anchor="middle" class="small">Firebase account</text>
+  </g>
+  <g>
+    <ellipse cx="470" cy="190" rx="130" ry="38" class="use"/><text x="470" y="197" text-anchor="middle" class="label">Browse / search jobs</text>
+    <ellipse cx="470" cy="290" rx="130" ry="38" class="use"/><text x="470" y="297" text-anchor="middle" class="label">View job details</text>
+    <ellipse cx="470" cy="390" rx="130" ry="38" class="use"/><text x="470" y="397" text-anchor="middle" class="label">Register / sign in</text>
+    <ellipse cx="470" cy="490" rx="130" ry="38" class="use"/><text x="470" y="497" text-anchor="middle" class="label">Read blog pages</text>
+    <ellipse cx="470" cy="590" rx="130" ry="38" class="use"/><text x="470" y="597" text-anchor="middle" class="label">Toggle theme</text>
+
+    <ellipse cx="865" cy="190" rx="145" ry="38" class="use"/><text x="865" y="197" text-anchor="middle" class="label">Create / manage own jobs</text>
+    <ellipse cx="865" cy="290" rx="145" ry="38" class="use"/><text x="865" y="297" text-anchor="middle" class="label">Review own applicants</text>
+    <ellipse cx="865" cy="390" rx="145" ry="38" class="use"/><text x="865" y="397" text-anchor="middle" class="label">Apply with resume URL</text>
+    <ellipse cx="865" cy="490" rx="145" ry="38" class="use"/><text x="865" y="497" text-anchor="middle" class="label">View / filter applications</text>
+    <ellipse cx="865" cy="590" rx="145" ry="38" class="use"/><text x="865" y="597" text-anchor="middle" class="label">Download PDF summary</text>
+  </g>
+  <text x="720" y="684" text-anchor="middle" class="small">Job poster and applicant capabilities share authenticated accounts; distinct server role enforcement is incomplete.</text>
+</svg>

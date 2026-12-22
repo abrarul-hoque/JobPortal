@@ -8,7 +8,7 @@ import { FaRegEye, FaRegEyeSlash } from 'react-icons/fa';
 
 const Register = () => {
     const navigate = useNavigate();
-    const { createUser, setUser, saveUserProfileOnRegister } = useContext(AuthContext);
+    const { createUser, saveUserProfileOnRegister } = useContext(AuthContext);
     const [showPassword, setShowPassword] = useState(false);
 
 
@@ -60,11 +60,10 @@ const Register = () => {
 
         // console.log(name, photo, email, password)
         createUser(email, password, name, photo)
-            .then(res => {
+            .then(() => {
                 //Updating/setting user name and photo url
                 saveUserProfileOnRegister(name, photo)
                     .then(() => {
-                        setUser({ ...res.user, displayName: name, photoURL: photo })
                         successToast();
                         setTimeout(() => {
                             navigate("/");

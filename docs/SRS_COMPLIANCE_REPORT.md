@@ -1,5 +1,11 @@
 # JobPortal SRS Compliance Report
 
+> **Archived report:** This earlier report was prepared before the supplied
+> DOCX requirements were extracted and contains provisional IDs and outdated
+> source paths. Do not use it as the current compliance result. Use
+> [SRS_COMPLIANCE_REPORT_CURRENT.md](./SRS_COMPLIANCE_REPORT_CURRENT.md) and
+> [REQUIREMENT_TRACEABILITY_CURRENT.md](./REQUIREMENT_TRACEABILITY_CURRENT.md).
+
 ## Source and identification caveat
 
 The supplied source files are [SRC_JobPortal.pdf](../rerources/SRC_JobPortal.pdf) and [Proporal_JobPortal.pdf](../rerources/Proporal_JobPortal.pdf). Their exact requirement text and original IDs could not be reliably extracted during this review. The earlier [REQUIREMENT_TRACEABILITY.md](./REQUIREMENT_TRACEABILITY.md) was a provisional pre-implementation matrix, not an authoritative transcription of the PDFs.

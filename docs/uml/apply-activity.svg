@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1180" viewBox="0 0 1000 1180">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#355b78"/></marker>
+    <style>
+      .title{font:700 28px Arial;fill:#17324d}.node{fill:#f5f9fc;stroke:#2c6e9b;stroke-width:2}
+      .decision{fill:#fff7e6;stroke:#b27720;stroke-width:2}.good{fill:#edf8f2;stroke:#327553;stroke-width:2}
+      .bad{fill:#fff0f0;stroke:#a64242;stroke-width:2}.txt{font:17px Arial;fill:#263f54}
+      .edge{stroke:#355b78;stroke-width:2.5;fill:none;marker-end:url(#arrow)}.small{font:14px Arial;fill:#355b78}
+    </style>
+  </defs>
+  <rect width="1000" height="1180" fill="#fff"/>
+  <text x="500" y="44" text-anchor="middle" class="title">Activity - Apply for a Job</text>
+  <ellipse cx="500" cy="95" rx="82" ry="30" class="good"/><text x="500" y="101" text-anchor="middle" class="txt">Start</text>
+  <rect x="330" y="155" width="340" height="68" rx="12" class="node"/><text x="500" y="196" text-anchor="middle" class="txt">Open job details and application form</text>
+  <polygon points="500,260 620,315 500,370 380,315" class="decision"/><text x="500" y="309" text-anchor="middle" class="txt">Signed in?</text><text x="500" y="332" text-anchor="middle" class="small">Firebase account</text>
+  <rect x="45" y="285" width="240" height="65" rx="12" class="bad"/><text x="165" y="325" text-anchor="middle" class="txt">Redirect to sign-in</text>
+  <rect x="330" y="415" width="340" height="68" rx="12" class="node"/><text x="500" y="456" text-anchor="middle" class="txt">Submit job ID + resume/portfolio URL</text>
+  <rect x="330" y="515" width="340" height="68" rx="12" class="node"/><text x="500" y="556" text-anchor="middle" class="txt">API verifies Firebase ID token</text>
+  <polygon points="500,615 650,675 500,735 350,675" class="decision"/><text x="500" y="668" text-anchor="middle" class="txt">Input valid, job exists,</text><text x="500" y="691" text-anchor="middle" class="txt">not owner / not expired?</text>
+  <rect x="45" y="645" width="240" height="65" rx="12" class="bad"/><text x="165" y="685" text-anchor="middle" class="txt">Return validation error</text>
+  <rect x="330" y="775" width="340" height="68" rx="12" class="node"/><text x="500" y="816" text-anchor="middle" class="txt">Check existing application</text>
+  <polygon points="500,875 620,925 500,975 380,925" class="decision"/><text x="500" y="931" text-anchor="middle" class="txt">Duplicate?</text>
+  <rect x="715" y="890" width="240" height="65" rx="12" class="bad"/><text x="835" y="930" text-anchor="middle" class="txt">Return HTTP 409</text>
+  <rect x="330" y="1010" width="340" height="68" rx="12" class="good"/><text x="500" y="1051" text-anchor="middle" class="txt">Transaction: insert + increment count</text>
+  <ellipse cx="500" cy="1125" rx="110" ry="28" class="good"/><text x="500" y="1131" text-anchor="middle" class="txt">Success / error response</text>
+  <path d="M500 125 L500 155" class="edge"/>
+  <path d="M380 315 L285 315" class="edge"/><text x="310" y="300" class="small">No</text>
+  <path d="M500 370 L500 415" class="edge"/><text x="515" y="398" class="small">Yes</text>
+  <path d="M500 483 L500 515" class="edge"/><path d="M500 583 L500 615" class="edge"/>
+  <path d="M350 675 L285 675" class="edge"/><text x="305" y="660" class="small">No</text>
+  <path d="M500 735 L500 775" class="edge"/><text x="515" y="759" class="small">Yes</text>
+  <path d="M500 843 L500 875" class="edge"/>
+  <path d="M620 925 L715 925" class="edge"/><text x="666" y="910" class="small">Yes</text>
+  <path d="M500 975 L500 1010" class="edge"/><text x="515" y="997" class="small">No</text>
+  <path d="M500 1078 L500 1097" class="edge"/>
+</svg>

@@ -1,5 +1,11 @@
 # JobPortal QA Test Report
 
+> **Archived QA snapshot:** The automated counts and lint result below are
+> from an earlier review and have been superseded. Current results are in
+> [QA_TEST_REPORT_CURRENT.md](./QA_TEST_REPORT_CURRENT.md): 23 backend tests
+> pass, and frontend build and lint pass. Browser checks in this older report
+> are historical, not re-run during the documentation refresh.
+
 ## Scope and evidence
 
 This review covers the 20 QA areas in the request. The browser checks used the local Vite application and local Express API. API reads used the configured MongoDB data; QA did not create, update, delete, or apply to any job. The server startup did create/ensure its configured indexes.

@@ -1,5 +1,12 @@
 # JobPortal Project Analysis
 
+> **Historical snapshot:** This pre-implementation analysis is retained for
+> context and does not describe the current system. Several statements below
+> are obsolete. Use [PROJECT_DESIGN.md](./PROJECT_DESIGN.md),
+> [SRS_COMPLIANCE_REPORT_CURRENT.md](./SRS_COMPLIANCE_REPORT_CURRENT.md), and
+> [QA_TEST_REPORT_CURRENT.md](./QA_TEST_REPORT_CURRENT.md) for the current
+> implementation.
+
 ## 1. Purpose
 
 This document records the implementation baseline before the JobPortal upgrade. It is based on the existing codebase and the official project documents:

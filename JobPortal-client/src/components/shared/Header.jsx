@@ -89,7 +89,7 @@ const Header = () => {
                                 {navLinks}
                             </ul>
                         </div>
-                        <NavLink to="/" className="text-2xl font-extrabold">Career<span className="text-[#2847FF]">Connect</span></NavLink>
+                        <NavLink to="/" className="text-2xl font-extrabold">Job<span className="text-[#2847FF]">Portal</span></NavLink>
                     </div>
                     <div className="navbar-center hidden lg:flex">
                         <ul className="menu menu-horizontal px-1">
